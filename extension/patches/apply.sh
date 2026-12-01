@@ -21,3 +21,10 @@ arch="$(uname -m)"
 # See https://github.com/tensorflow/tensorflow/pull/86413 and the
 # referenced threads.
 git apply $dir/cuda_ncrtc_builtins.patch
+
+# GCC rejects the out-of-class definition of Future<T>::Flatten() const&
+# in tsl/concurrency/future.h ("no declaration matches"), because the
+# declaration says !is_move_only and the definition says
+# !Future<T>::is_move_only. EXLA compiles against this header, so EXLA
+# fails to build with GCC. The patch uses the same trait in both places.
+git apply $dir/tsl_future_gcc.patch
