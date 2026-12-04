@@ -9,8 +9,8 @@
 BUILD_MODE ?= opt # can also be dbg
 OPENXLA_GIT_REPO ?= https://github.com/openxla/xla.git
 
-# Same revision as Jax 0.11.2
-OPENXLA_GIT_REV ?= 91888df6ce85102c30220e41d952065925e10886
+# Same revision as Jax 0.12.0
+OPENXLA_GIT_REV ?= d867969800d4a8fd045505eabc65e1e66f30794f
 
 # Private configuration
 BAZEL_FLAGS = --define "framework_shared_object=false" -c $(BUILD_MODE)
