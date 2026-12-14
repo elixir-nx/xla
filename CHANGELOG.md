@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [v0.12.0](https://github.com/elixir-nx/xla/tree/v0.12.0) (2026-12-14)
+
+### Changed
+
+* Bumped XLA to the revision of Jax 0.12.0 ([#137](https://github.com/elixir-nx/xla/pull/137))
+* Raised the HTTP header limit used to download archives ([#135](https://github.com/elixir-nx/xla/pull/135))
+
+### Fixed
+
+* Race in the cuDNN graph compilation when compiling concurrently on CUDA, fixed upstream in the new XLA revision ([#137](https://github.com/elixir-nx/xla/pull/137))
+* EXLA failing to compile against the XLA headers with GCC ([#136](https://github.com/elixir-nx/xla/pull/136))
+* The x86_64 macOS build ([#134](https://github.com/elixir-nx/xla/pull/134))
+
 ## [v0.10.0](https://github.com/elixir-nx/xla/tree/v0.10.0) (2026-02-10)
 
 ### Added
