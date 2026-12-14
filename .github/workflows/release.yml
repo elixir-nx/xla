@@ -166,7 +166,7 @@ jobs:
 
   macos-arm:
     name: "aarch64-darwin-cpu"
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
         with:
